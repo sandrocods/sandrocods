@@ -94,6 +94,69 @@ I enjoy developing reliable applications, designing API architectures, and build
  > 
 > 🔑 7 Private Repositories 
  > 
+**I'm an Early 🐤** 
+
+```text
+🌞 Morning                229 commits         ██████░░░░░░░░░░░░░░░░░░░   23.44 % 
+🌆 Daytime                260 commits         ███████░░░░░░░░░░░░░░░░░░   26.61 % 
+🌃 Evening                326 commits         ████████░░░░░░░░░░░░░░░░░   33.37 % 
+🌙 Night                  162 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
+```
+📅 **I'm Most Productive on Thursday** 
+
+```text
+Monday                   68 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
+Tuesday                  235 commits         ██████░░░░░░░░░░░░░░░░░░░   24.05 % 
+Wednesday                191 commits         █████░░░░░░░░░░░░░░░░░░░░   19.55 % 
+Thursday                 238 commits         ██████░░░░░░░░░░░░░░░░░░░   24.36 % 
+Friday                   115 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
+Saturday                 66 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
+Sunday                   64 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Jakarta
+
+💬 Programming Languages: 
+Python                   2 hrs 16 mins       █████████████████████░░░░   83.87 % 
+Text                     9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
+Other                    7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
+HTML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.19 % 
+Java                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+
+🔥 Editors: 
+PyCharm                  2 hrs 25 mins       ██████████████████████░░░   89.53 % 
+Claude Code              17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
+
+💻 Operating System: 
+Windows                  2 hrs 42 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 17 mins (10.47%)
+
+✍️ 963 lines written by AI, 829 lines written by hand (53.74% AI-written)
+
+🔤 3,646,695 Input Tokens, 25,929 Output Tokens
+
+💵 $11.33 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 9 AI Prompts
+
+DeepSeek                 963 lines           █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+⚖️ Balanced with AI — 53.74% of written lines came from AI
+📝 Concise Prompter — average 28 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 52.37% of changed lines were hand-edited
+```
+
 **I Mostly Code in Python** 
 
 ```text
@@ -107,5 +170,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 17:33:59 UTC
+ Last Updated on 10/12/2026 18:02:51 UTC
 <!--END_SECTION:waka-->
