@@ -94,52 +94,6 @@ I enjoy developing reliable applications, designing API architectures, and build
  > 
 > 🔑 7 Private Repositories 
  > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                229 commits         ██████░░░░░░░░░░░░░░░░░░░   23.44 % 
-🌆 Daytime                260 commits         ███████░░░░░░░░░░░░░░░░░░   26.61 % 
-🌃 Evening                326 commits         ████████░░░░░░░░░░░░░░░░░   33.37 % 
-🌙 Night                  162 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.58 % 
-```
-📅 **I'm Most Productive on Thursday** 
-
-```text
-Monday                   68 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
-Tuesday                  235 commits         ██████░░░░░░░░░░░░░░░░░░░   24.05 % 
-Wednesday                191 commits         █████░░░░░░░░░░░░░░░░░░░░   19.55 % 
-Thursday                 238 commits         ██████░░░░░░░░░░░░░░░░░░░   24.36 % 
-Friday                   115 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
-Saturday                 66 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
-Sunday                   64 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Jakarta
-
-💬 Programming Languages: 
-Python                   2 hrs 37 mins       ███████████████████████░░   90.26 % 
-HTML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
-Text                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
-.env file                2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
-textmate                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
-
-🔥 Editors: 
-PyCharm                  2 hrs 54 mins       █████████████████████████   100.00 % 
-
-💻 Operating System: 
-Windows                  2 hrs 54 mins       █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
 **I Mostly Code in Python** 
 
 ```text
@@ -153,5 +107,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 17:03:03 UTC
+ Last Updated on 10/12/2026 17:33:59 UTC
 <!--END_SECTION:waka-->
