@@ -121,40 +121,23 @@ Sunday                   64 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Python                   2 hrs 16 mins       █████████████████████░░░░   83.87 % 
-Text                     9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
-Other                    7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
-HTML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.19 % 
-Java                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+Python                   2 hrs 13 mins       ███████████████████████░░   91.59 % 
+HTML                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.68 % 
+Text                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.70 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+.env file                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-PyCharm                  2 hrs 25 mins       ██████████████████████░░░   89.53 % 
-Claude Code              17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
+PyCharm                  2 hrs 25 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  2 hrs 42 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 25 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 mins (10.47%)
-
-✍️ 963 lines written by AI, 829 lines written by hand (53.74% AI-written)
-
-🔤 3,646,695 Input Tokens, 25,929 Output Tokens
-
-💵 $11.33 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 9 AI Prompts
-
-DeepSeek                 963 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-⚖️ Balanced with AI — 53.74% of written lines came from AI
-📝 Concise Prompter — average 28 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 52.37% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -170,5 +153,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 11/12/2026 17:02:54 UTC
+ Last Updated on 11/12/2026 17:32:47 UTC
 <!--END_SECTION:waka-->
