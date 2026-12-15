@@ -121,17 +121,17 @@ Sunday                   64 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Python                   3 hrs 55 mins       ██████████████████████░░░   86.29 % 
-Text                     29 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.85 % 
-Bash                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
-.env file                0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
-HTML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Python                   4 hrs 17 mins       ███████████████████░░░░░░   77.24 % 
+HTML                     26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
+Text                     24 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+Bash                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.80 % 
+textmate                 8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
 
 🔥 Editors: 
-PyCharm                  4 hrs 32 mins       █████████████████████████   100.00 % 
+PyCharm                  5 hrs 33 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  4 hrs 32 mins       █████████████████████████   100.00 % 
+Windows                  5 hrs 33 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -153,5 +153,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 17:02:35 UTC
+ Last Updated on 15/12/2026 17:32:39 UTC
 <!--END_SECTION:waka-->
